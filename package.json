@@ -17,8 +17,8 @@
   "devDependencies": {
     "@types/node": "^20.11.0",
     "husky": "^9.0.0",
-    "prettier": "^3.2.0",
-    "turbo": "^2.0.0",
+    "prettier": "^3.8.3",
+    "turbo": "^2.9.14",
     "typescript": "^5.3.0"
   },
   "pnpm": {
@@ -37,6 +37,6 @@
     "pnpm": ">=9.0.0"
   },
   "dependencies": {
-    "@rollup/rollup-darwin-arm64": "^4.59.0"
+    "@rollup/rollup-darwin-arm64": "^4.60.4"
   }
 }
